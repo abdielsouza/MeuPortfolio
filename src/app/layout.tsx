@@ -3,6 +3,7 @@ import type { Metadata } from "next"
 import { Kode_Mono } from "next/font/google"
 // import LocalFont from "next/font/local"
 import { Analytics } from "@vercel/analytics/next"
+import { SpeedInsights } from "@vercel/speed-insights/next"
 import "./globals.css"
 
 /*
@@ -56,6 +57,7 @@ export default function RootLayout({
       <body className={`${monoFont.className} font-mono antialiased bg-background text-foreground`}>
         {children}
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   )
