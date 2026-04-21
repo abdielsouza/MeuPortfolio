@@ -12,6 +12,7 @@
     "@tailwindcss/postcss": "^4.1.17",
     "@types/nodemailer": "^7.0.3",
     "@vercel/analytics": "^1.5.0",
+    "@vercel/speed-insights": "^2.0.0",
     "autoprefixer": "^10.4.22",
     "dotenv": "^17.2.3",
     "lucide-react": "^0.451.0",
